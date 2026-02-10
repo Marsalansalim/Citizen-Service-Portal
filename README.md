@@ -1,16 +1,34 @@
 # Citizen Service Portal – Spring Boot Project
 Citizen Service Portal (CSP)
 
-A role-based Spring Boot web application that digitizes government service requests with a structured multi-stage approval workflow.
+A role-based web application built using Spring Boot that digitizes government service requests and implements a structured workflow for application verification and approval.
 
-Implemented secure authentication & authorization using Spring Security (BCrypt)
+Features
 
-Built end-to-end workflow: Citizen → Clerk Verification → Officer Approval → Certificate Generation
+Role-based access (Citizen, Clerk, Officer, Admin)
 
-Designed using MVC layered architecture with Service–Repository separation
+Citizen application submission with document upload
 
-Supports document upload, status tracking, audit history, and PDF certificate download
+Multi-stage verification and approval workflow
 
-Tech Stack: Spring Boot, Spring MVC, Spring Security, JPA (Hibernate), MySQL, Thymeleaf
+Application status tracking with history
+
+PDF certificate generation and download
+
+Secure authentication using Spring Security (BCrypt)
+
+Tech Stack
+
+Backend: Spring Boot, Spring MVC, Spring Security
+
+Database: MySQL, Spring Data JPA (Hibernate)
+
+Frontend: Thymeleaf, HTML, CSS
+
+Architecture: Layered MVC (Controller → Service → Repository)
+
+Workflow
+
+Citizen submits application → Clerk verifies → Officer approves/rejects → Certificate generated.
 
 Author: Mohammad Arsalan
